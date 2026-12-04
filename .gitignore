@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+agentloft-key.env
+snapshots/
+config.json
+*.snapshot.json

@@ -1,0 +1,382 @@
+{
+  "owners": {
+    "7": "You",
+    "18": "Maya Brooks",
+    "29": "Jordan Ellis"
+  },
+  "archived_stages": [
+    "Closed Out"
+  ],
+  "properties": {
+    "DEMO-101": {
+      "title": "Harborview listing",
+      "mls": "demo",
+      "url": "https://example.invalid/property/demo-101"
+    },
+    "DEMO-202": {
+      "title": "Oak Meadow listing",
+      "mls": "demo",
+      "url": "https://example.invalid/property/demo-202"
+    },
+    "DEMO-303": {
+      "title": "Cedar Lane home",
+      "mls": "demo",
+      "url": "https://example.invalid/property/demo-303"
+    }
+  },
+  "people": [
+    {
+      "id": 101,
+      "name": "Avery Hayes",
+      "assigned_user_id": 18,
+      "stage": "Lead",
+      "created_at": "2026-06-02T00:00:00.000Z",
+      "email": "avery@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 102,
+      "name": "Morgan Cole",
+      "assigned_user_id": 18,
+      "stage": "Following Up",
+      "created_at": "2026-01-16T00:00:00.000Z",
+      "email": "morgan@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 103,
+      "name": "Jordan Reed",
+      "assigned_user_id": 29,
+      "stage": "Lead",
+      "created_at": "2026-11-21T00:00:00.000Z",
+      "email": "jordan@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 104,
+      "name": "Casey Lane",
+      "assigned_user_id": 7,
+      "stage": "Following Up",
+      "created_at": "2026-08-02T00:00:00.000Z",
+      "email": "casey@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 105,
+      "name": "Riley Stone",
+      "assigned_user_id": 18,
+      "stage": "Lead",
+      "created_at": "2026-10-03T00:00:00.000Z",
+      "email": "riley@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 106,
+      "name": "Sam Taylor",
+      "assigned_user_id": 29,
+      "stage": "Lead",
+      "created_at": "2026-10-14T00:00:00.000Z",
+      "email": "sam@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 107,
+      "name": "Drew Park",
+      "assigned_user_id": 7,
+      "stage": "Following Up",
+      "created_at": "2026-11-30T00:00:00.000Z",
+      "email": "drew@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 108,
+      "name": "Quinn Lake",
+      "assigned_user_id": 18,
+      "stage": "Lead",
+      "created_at": "2026-09-12T00:00:00.000Z",
+      "email": "quinn@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 109,
+      "name": "Jamie Reese",
+      "assigned_user_id": 29,
+      "stage": "Lead",
+      "created_at": "2026-05-09T00:00:00.000Z",
+      "email": "jamie@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 110,
+      "name": "Robin Parker",
+      "assigned_user_id": 7,
+      "stage": "Lead",
+      "created_at": "2026-11-25T00:00:00.000Z",
+      "email": "robin@example.invalid",
+      "phone": true
+    },
+    {
+      "id": 111,
+      "name": "Alex River",
+      "assigned_user_id": 18,
+      "stage": "Lead",
+      "created_at": "2026-11-11T00:00:00.000Z",
+      "email": "alex@example.invalid",
+      "phone": true
+    }
+  ],
+  "inquiries": [
+    {
+      "id": 303,
+      "person_id": 105,
+      "type": "property-question",
+      "listing_id": "DEMO-101",
+      "created_at": "2026-11-30T17:40:00.000Z",
+      "message": "Does this home have an HOA?"
+    },
+    {
+      "id": 304,
+      "person_id": 110,
+      "type": "take-a-tour",
+      "listing_id": "DEMO-202",
+      "created_at": "2026-11-26T21:15:00.000Z",
+      "message": "I am interested in seeing this home."
+    },
+    {
+      "id": 306,
+      "person_id": 111,
+      "type": "basic-contact",
+      "listing_id": null,
+      "created_at": "2026-11-13T15:00:00.000Z",
+      "message": "I would like help getting started."
+    }
+  ],
+  "searches": [
+    {
+      "id": 501,
+      "person_id": 101,
+      "title": "Coastal district",
+      "criteria": "3+ beds · up to $650,000",
+      "created_by_type": "person",
+      "frequency": "Daily",
+      "created_at": "2026-10-11T12:00:00.000Z"
+    },
+    {
+      "id": 502,
+      "person_id": 102,
+      "title": "Oak Meadow",
+      "criteria": "2+ beds · up to $450,000",
+      "created_by_type": "person",
+      "frequency": "Daily",
+      "created_at": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "id": 503,
+      "person_id": 105,
+      "title": "Coastal district",
+      "criteria": "3+ beds · up to $550,000",
+      "created_by_type": "user",
+      "frequency": "Weekly",
+      "created_at": "2026-11-30T12:00:00.000Z"
+    },
+    {
+      "id": 505,
+      "person_id": 108,
+      "title": "Oak Meadow",
+      "criteria": "2+ beds · up to $400,000",
+      "created_by_type": "user",
+      "frequency": "Weekly",
+      "created_at": "2026-10-15T12:00:00.000Z"
+    },
+    {
+      "id": 506,
+      "person_id": 109,
+      "title": "Coastal district",
+      "criteria": "3+ beds · up to $550,000",
+      "created_by_type": "person",
+      "frequency": "Daily",
+      "created_at": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "id": 507,
+      "person_id": 110,
+      "title": "Oak Meadow",
+      "criteria": "2+ beds · up to $475,000",
+      "created_by_type": "person",
+      "frequency": "Daily",
+      "created_at": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "id": 508,
+      "person_id": 105,
+      "title": "Townhomes",
+      "criteria": "3+ beds · up to $500,000",
+      "created_by_type": "user",
+      "frequency": "Weekly",
+      "created_at": "2026-11-30T12:00:00.000Z"
+    },
+    {
+      "id": 509,
+      "person_id": 106,
+      "title": "Oak Meadow",
+      "criteria": "3+ beds · up to $550,000",
+      "created_by_type": "user",
+      "frequency": "Weekly",
+      "created_at": "2026-11-27T12:00:00.000Z"
+    }
+  ],
+  "saves": [
+    {
+      "id": 601,
+      "person_id": 101,
+      "listing_id": "DEMO-101",
+      "mls": "demo",
+      "is_saved": true,
+      "created_at": "2026-12-01T15:00:00.000Z"
+    },
+    {
+      "id": 602,
+      "person_id": 102,
+      "listing_id": "DEMO-202",
+      "mls": "demo",
+      "is_saved": true,
+      "created_at": "2026-11-24T15:00:00.000Z"
+    },
+    {
+      "id": 603,
+      "person_id": 105,
+      "listing_id": "DEMO-101",
+      "mls": "demo",
+      "is_saved": true,
+      "created_at": "2026-11-30T16:00:00.000Z"
+    },
+    {
+      "id": 605,
+      "person_id": 109,
+      "listing_id": "DEMO-101",
+      "mls": "demo",
+      "is_saved": true,
+      "created_at": "2026-11-21T15:00:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 702,
+      "person_id": 105,
+      "listing_id": "DEMO-101",
+      "mls": "demo",
+      "admin_user_id": 18,
+      "comment": "Verify the HOA details before replying.",
+      "created_at": "2026-11-30T18:00:00.000Z"
+    }
+  ],
+  "views": [
+    {
+      "id": 801,
+      "person_id": 101,
+      "property": "DEMO-101",
+      "created_at": "2026-11-30T14:00:00.000Z",
+      "url": "https://example.invalid/property/demo-101"
+    },
+    {
+      "id": 802,
+      "person_id": 101,
+      "property": "DEMO-101",
+      "created_at": "2026-12-01T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-101"
+    },
+    {
+      "id": 804,
+      "person_id": 102,
+      "property": "DEMO-202",
+      "created_at": "2026-11-26T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-202"
+    },
+    {
+      "id": 805,
+      "person_id": 102,
+      "property": "DEMO-202",
+      "created_at": "2026-12-01T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-202"
+    },
+    {
+      "id": 806,
+      "person_id": 103,
+      "property": "DEMO-303",
+      "created_at": "2026-11-29T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-303"
+    },
+    {
+      "id": 807,
+      "person_id": 104,
+      "property": "DEMO-101",
+      "created_at": "2026-12-01T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-101"
+    },
+    {
+      "id": 809,
+      "person_id": 105,
+      "property": "DEMO-101",
+      "created_at": "2026-11-30T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-101"
+    },
+    {
+      "id": 810,
+      "person_id": 108,
+      "property": "DEMO-202",
+      "created_at": "2026-11-12T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-202"
+    },
+    {
+      "id": 811,
+      "person_id": 109,
+      "property": "DEMO-101",
+      "created_at": "2026-11-27T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-101"
+    },
+    {
+      "id": 813,
+      "person_id": 110,
+      "property": "DEMO-202",
+      "created_at": "2026-11-26T15:00:00.000Z",
+      "url": "https://example.invalid/property/demo-202"
+    }
+  ],
+  "scope_id": "fictional-manager-demo",
+  "sample": true,
+  "collected_at": "2026-12-01T21:00:00Z",
+  "timezone": "America/New_York",
+  "self_owner_id": 7,
+  "coverage": {
+    "people": {
+      "complete": true,
+      "from": "2026-11-01T00:00:00Z",
+      "to": "2026-12-01T21:00:00Z"
+    },
+    "views": {
+      "complete": true,
+      "from": "2026-11-01T00:00:00Z",
+      "to": "2026-12-01T21:00:00Z"
+    },
+    "inquiries": {
+      "complete": true,
+      "from": "2026-11-01T00:00:00Z",
+      "to": "2026-12-01T21:00:00Z"
+    },
+    "searches": {
+      "complete": true,
+      "from": "2026-11-01T00:00:00Z",
+      "to": "2026-12-01T21:00:00Z"
+    },
+    "saves": {
+      "complete": true,
+      "from": "2026-11-01T00:00:00Z",
+      "to": "2026-12-01T21:00:00Z"
+    },
+    "comments": {
+      "complete": true,
+      "from": "2026-11-01T00:00:00Z",
+      "to": "2026-12-01T21:00:00Z"
+    }
+  }
+}

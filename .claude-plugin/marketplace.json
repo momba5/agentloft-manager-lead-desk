@@ -1,0 +1,17 @@
+{
+  "name": "omnishun",
+  "description": "Claude skills for AgentLoft real-estate teams, by Omnishun.com.",
+  "owner": {
+    "name": "Omnishun.com",
+    "url": "https://omnishun.com/"
+  },
+  "plugins": [
+    {
+      "name": "agentloft-manager-lead-desk",
+      "description": "Daily lead review for AgentLoft team managers from AgentLoft's read-only API.",
+      "version": "0.1.0",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

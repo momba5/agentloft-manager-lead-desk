@@ -1,0 +1,11 @@
+{
+  "scope_id": "my-agentloft-installation",
+  "timezone": "America/New_York",
+  "self_owner_id": null,
+  "owners": {},
+  "archived_stages": [],
+  "slack": {
+    "channel": null,
+    "members": {}
+  }
+}
