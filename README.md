@@ -32,6 +32,25 @@ send yourself.
 - **Node.js 18+** and **Python 3.11+** on your computer. Claude checks for both
   on the first run and tells you if one is missing.
 
+## Quickest way: let Claude set it up
+
+1. Make an empty folder for your lead desk, such as `Documents\agentloft-lead-desk`
+   on Windows or `Documents/agentloft-lead-desk` on a Mac, and open it in
+   Claude Desktop's **Code** tab.
+2. Say:
+
+   > Install the AgentLoft Manager Lead Desk from https://github.com/momba5/agentloft-manager-lead-desk, then set it up.
+
+3. When Claude says to, start a new Code tab session in the same folder and
+   say **"Set up my AgentLoft lead desk."**
+
+Claude asks before each step. The one part only you can do is creating your
+AgentLoft key and pasting it into the file Claude opens for you
+([Step 3](#step-3-create-your-agentloft-key-and-paste-it-in)). Never paste it
+into the chat. Want a look first? Say **"Show me a demo."** It uses made-up leads.
+
+Steps 1 to 4 below are the same setup, done by hand.
+
 ## Step 1: Install the skill
 
 **Claude Desktop Code tab or Claude Code (recommended)**
