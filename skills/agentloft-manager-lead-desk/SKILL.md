@@ -3,7 +3,7 @@ name: agentloft-manager-lead-desk
 description: Daily lead review for AgentLoft primary managers, solo agents or teams, from AgentLoft's read-only API. Covers requests, top opportunities, gaps, lead briefs, saved searches, trends and changes.
 compatibility: Reports need Node.js 18+. Live refresh needs Python 3.11+, network access to api.agentloft.com and the manager's AgentLoft key in agentloft-key.env in their lead-desk folder (or AGENTLOFT_CRM_API_KEY in the environment), normally in Claude Code or the Claude Desktop Code tab.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Omnishun.com"
 ---
 
