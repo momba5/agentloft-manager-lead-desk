@@ -98,6 +98,8 @@ Claude checks Node.js and Python. Then, with your okay, it creates:
 - `agentloft-key.env`, the place for your AgentLoft key, holding the
   placeholder `al_live_your_key_here` until you paste your key in
 - `.claude/settings.json`, a rule that stops Claude from opening your key file
+- `CLAUDE.md`, a short note that tells Claude this folder is your lead desk, so
+  *What can you do?* here gets you the list of things to ask
 
 It then offers to open `agentloft-key.env` in Notepad (TextEdit on a Mac).
 
@@ -158,6 +160,8 @@ Open the Code tab in your lead-desk folder and try:
 - *Which active buyers don't have a saved search?*
 - *What changed since I last checked?*
 - *Show me the dashboard.*
+
+Ask *What can you do?* in your lead-desk folder any time, and Claude shows this list.
 
 **Working alone?** Once Claude knows the only owner is you, it talks about your
 leads instead of a team, skips agent comparisons, and the dashboard shows

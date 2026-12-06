@@ -29,7 +29,10 @@ class SetupFolderTests(unittest.TestCase):
                              (SKILL / "agentloft-key.env.example").read_text(encoding="utf-8"))
             rules = json.loads((folder / ".claude" / "settings.json").read_text(encoding="utf-8"))
             self.assertEqual(rules["permissions"]["deny"], DENY)
-            self.assertEqual(len(json.loads(r.stdout)["created"]), 4)
+            note = (folder / "CLAUDE.md").read_text(encoding="utf-8")
+            self.assertIn("Things you can ask", note)
+            self.assertIn("agentloft-manager-lead-desk", note)
+            self.assertEqual(len(json.loads(r.stdout)["created"]), 5)
 
     def test_rerun_keeps_a_pasted_key_and_merges_existing_settings(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -39,6 +42,7 @@ class SetupFolderTests(unittest.TestCase):
             (folder / ".claude").mkdir()
             (folder / ".claude" / "settings.json").write_text(
                 json.dumps({"model": "x", "permissions": {"allow": ["Bash(node:*)"], "deny": ["Read(./other)"]}}), encoding="utf-8")
+            (folder / "CLAUDE.md").write_text("My own notes.\n", encoding="utf-8")
             r = run(folder)
             self.assertEqual(r.returncode, 0, r.stderr)
             self.assertEqual((folder / "agentloft-key.env").read_text(encoding="utf-8"), pasted)
@@ -47,6 +51,7 @@ class SetupFolderTests(unittest.TestCase):
             self.assertEqual(rules["model"], "x")
             self.assertEqual(rules["permissions"]["allow"], ["Bash(node:*)"])
             self.assertEqual(rules["permissions"]["deny"], ["Read(./other)"] + DENY)
+            self.assertEqual((folder / "CLAUDE.md").read_text(encoding="utf-8"), "My own notes.\n")
             again = json.loads(run(folder).stdout)
             self.assertEqual(again["created"], [])
 

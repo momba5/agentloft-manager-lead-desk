@@ -1,9 +1,9 @@
 ---
 name: agentloft-manager-lead-desk
-description: Daily lead review for AgentLoft primary managers, solo agents or teams, from AgentLoft's read-only API. Covers requests, top opportunities, gaps, lead briefs, saved searches, trends and changes.
+description: Daily lead review for AgentLoft primary managers, solo or team, from AgentLoft's read-only API: requests, top leads, gaps, lead briefs, saved searches, trends, changes. Load it to list what it can do.
 compatibility: Reports need Node.js 18+. Live refresh needs Python 3.11+, network access to api.agentloft.com and the manager's AgentLoft key in agentloft-key.env in their lead-desk folder (or AGENTLOFT_CRM_API_KEY in the environment), normally in Claude Code or the Claude Desktop Code tab.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   author: "Omnishun.com"
 ---
 
@@ -57,7 +57,8 @@ if `python` is missing.
 Reuse one snapshot for every section of a review. Do not collect again per question.
 
 - **Demo.** If the manager asks for a demo, pass `--sample` instead of
-  `--input <snapshot>` (step 2). Skip collection and setup.
+  `--input <snapshot>` (step 2). Skip collection and setup. End the demo
+  answer with the list in section 6.
 - **Snapshot provided.** If the manager attached or named a snapshot file, use
   it and state its age.
 - **Latest snapshot.** Use the newest file in `<private>/snapshots/` if it is
@@ -169,3 +170,33 @@ their own leads), or to check who reacted ✅, follow
 connecting Slack, matching agents to Slack people, the message format, and the
 preview-then-send rule. Without Slack tools in the session, explain how to
 connect and stop.
+
+## 6. Things you can ask
+
+Show this list when the manager asks what the lead desk can do, what they can
+ask, or for help; at the end of a demo answer; and when first-run setup
+finishes. Do not add it to ordinary reports. Show it as written, without
+adding anything the skill does not do. When the manager works alone (`solo:
+true`, or they said so during setup), use the **Solo** wording instead.
+
+> **Things you can ask**
+>
+> - *What should I look at today?* The daily review.
+> - *Who asked for something?* Showing requests, home-value and contact forms,
+>   and who owns each lead.
+> - *Which leads should we talk about first?* Ranked, with the reason for each.
+> - *How are my agents' lead books looking?* Each agent's leads and gaps.
+>   **Solo:** *Show me all my leads.*
+> - *Tell me about lead 12345 and draft a follow-up.* A brief, and a draft for
+>   you to edit and send yourself.
+> - *Who's interested in this listing?* Name a listing from a report, or give
+>   its MLS number.
+> - *Which active buyers don't have a saved search?*
+> - *What changed since I last checked?* or *What changed over the last two weeks?*
+> - *Show me the dashboard.*
+> - *Send my agents their hot leads on Slack.* Optional. Nothing is sent until
+>   you approve it. **Solo:** *Put my hot leads in Slack.*
+> - *Show me a demo.* All of the above, with made-up leads.
+>
+> Fresh data is read only when you ask. Ask *What can you do?* in your
+> lead-desk folder any time to see this list again.

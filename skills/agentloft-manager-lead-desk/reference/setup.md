@@ -52,6 +52,9 @@ It creates only what is missing and never overwrites anything:
 3. `agentloft-key.env`, holding only the placeholder `al_live_your_key_here`.
 4. Rules in `.claude/settings.json` that stop Claude from opening or changing
    the key file. If that file already exists, the rules are added to it.
+5. `CLAUDE.md`, a short note Claude reads in every session here: this folder is
+   a lead desk, so "What can you do?" or "help" shows the **Things you can ask**
+   list. An existing `CLAUDE.md` is kept as it is.
 
 Tell the manager what it created and what it kept. If it reports a problem
 with `.claude/settings.json`, show them the rules it names so they can add them.
@@ -75,6 +78,9 @@ Claude.
    It prints only whether a usable key is set and where it came from. If it says
    the placeholder is still there or the key looks incomplete, ask the manager
    to fix the file. Never open it yourself.
+
+While the manager gets their key, mention they can say *Show me a demo* to see
+the reports with made-up leads.
 
 Never ask for the key in the conversation. If the manager pastes it into the
 chat anyway, do not repeat it. Suggest revoking that key in AgentLoft and
@@ -114,6 +120,9 @@ empty if they don't use such a stage.
 These are the manager's own labels, not verified by the API. Each collection
 copies them into its snapshot, so they apply from the next refresh. Until then,
 `report.cjs --owner mine --self-owner <id>` gives My Leads on the current snapshot.
+
+When setup is done (after this step, or after step 4 if the manager skips
+naming owners), show the **Things you can ask** list in SKILL.md section 6.
 
 ## 6. Day to day
 

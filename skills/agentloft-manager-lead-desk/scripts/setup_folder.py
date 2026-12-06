@@ -3,8 +3,9 @@
 AgentLoft Manager Lead Desk. Another Fabulous Creation by Omnishun.com, built for AgentLoft users. https://omnishun.com/
 
 Creates snapshots/, config.json (from config.example.json), agentloft-key.env
-(from agentloft-key.env.example, holding only the placeholder) and rules in
-.claude/settings.json that stop Claude from opening or changing the key file.
+(from agentloft-key.env.example, holding only the placeholder), rules in
+.claude/settings.json that stop Claude from opening or changing the key file,
+and a CLAUDE.md that tells Claude this folder is a lead desk.
 Nothing that already exists is overwritten, and no key is ever read or printed.
 """
 import argparse
@@ -15,6 +16,18 @@ import re
 SKILL = Path(__file__).resolve().parents[1]
 KEY_FILE = "agentloft-key.env"
 DENY = ["Read(./" + KEY_FILE + ")", "Edit(./" + KEY_FILE + ")"]
+# Claude reads CLAUDE.md at the start of every session in this folder.
+FOLDER_NOTE = """# AgentLoft lead desk
+
+This folder is an AgentLoft lead desk, set up by the AgentLoft Manager Lead Desk
+skill (agentloft-manager-lead-desk).
+
+- For questions about leads, agents, requests, listings, saved searches, changes
+  or the dashboard, use that skill.
+- When asked what you can do here, for help, or what to ask, use that skill and
+  show its "Things you can ask" list.
+- Never open, read or edit agentloft-key.env.
+"""
 
 
 def write_new(path, text):
@@ -85,6 +98,13 @@ def main():
         settings.parent.mkdir(exist_ok=True)
         write_new(settings, json.dumps({"permissions": {"deny": DENY}}, indent=2) + "\n")
         created.append(".claude/settings.json rules")
+
+    note = folder / "CLAUDE.md"
+    if note.exists():
+        kept.append("CLAUDE.md")
+    else:
+        write_new(note, FOLDER_NOTE)
+        created.append("CLAUDE.md")
 
     print(json.dumps({"folder": str(folder), "created": created, "kept": kept, "problems": problems}, indent=2))
     raise SystemExit(1 if problems else 0)
