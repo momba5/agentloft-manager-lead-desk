@@ -269,6 +269,13 @@ update when the version changes. Then attach the new `dist/` zip to a GitHub
 release. Managers update with `claude plugin update agentloft-manager-lead-desk`,
 or by downloading the new zip.
 
+## License
+
+Free to use under the [PolyForm Shield License 1.0.0](LICENSE.md). In plain
+terms: you can use it, change it for your business and share it, but not to
+offer a product that competes with it. It comes as is, with no warranty. To use
+it in a way the license doesn't cover, contact [Omnishun.com](https://omnishun.com/).
+
 ---
 
 Another Fabulous Creation by [Omnishun.com](https://omnishun.com/), built for AgentLoft users. Not an official AgentLoft product.

@@ -74,6 +74,14 @@ def validate():
         errors.append("compatibility must be 500 characters or fewer")
     if len(body.split("\n")) > 500:
         errors.append("SKILL.md body should stay under 500 lines")
+    # The license ships inside the zip, matches the repository's copy and is named in the frontmatter.
+    license_file = SKILL_DIR / "LICENSE.md"
+    if not license_file.is_file():
+        errors.append("LICENSE.md is missing from the skill folder")
+    elif (ROOT / "LICENSE.md").is_file() and license_file.read_bytes() != (ROOT / "LICENSE.md").read_bytes():
+        errors.append("the skill folder's LICENSE.md must match the repository's LICENSE.md")
+    if "LICENSE.md" not in fields.get("license", ""):
+        errors.append("frontmatter license must point to LICENSE.md")
     # The linked Omnishun.com credit must stay in the dashboard's bottom footer.
     dashboard = (SKILL_DIR / "assets" / "dashboard.html").read_text(encoding="utf-8")
     if not re.search(r'<footer[^>]*>.*href="https://omnishun\.com/"[^>]*>Another Fabulous Creation by Omnishun\.com', dashboard):

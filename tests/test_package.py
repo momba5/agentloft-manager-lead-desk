@@ -23,7 +23,7 @@ class PackageTests(unittest.TestCase):
         for required in ["scripts/report.cjs", "scripts/collect.py", "scripts/owners.cjs", "scripts/build-preview.cjs", "scripts/setup_folder.py",
                          "shared/report-model.cjs", "shared/sample.json", "assets/dashboard.html",
                          "reference/setup.md", "reference/sections.md", "reference/workflow.md", "config.example.json",
-                         "agentloft-key.env.example"]:
+                         "agentloft-key.env.example", "LICENSE.md"]:
             self.assertIn("agentloft-manager-lead-desk/" + required, names)
 
     def test_build_refuses_a_real_key_or_key_file(self):
@@ -44,6 +44,12 @@ class PackageTests(unittest.TestCase):
                 package.SKILL_DIR = original
         template = (original / "agentloft-key.env.example").read_text(encoding="utf-8")
         self.assertIn("AGENTLOFT_CRM_API_KEY=al_live_your_key_here", template)
+
+    def test_license_ships_with_its_required_notice(self):
+        text = (package.ROOT / "LICENSE.md").read_text(encoding="utf-8")
+        self.assertTrue(text.startswith("Required Notice: Copyright 2026 Omnishun.com"))
+        self.assertIn("# PolyForm Shield License 1.0.0", text)
+        self.assertEqual((package.SKILL_DIR / "LICENSE.md").read_bytes(), (package.ROOT / "LICENSE.md").read_bytes())
 
     def test_only_listed_agentloft_addresses_may_appear(self):
         self.assertEqual(package.agentloft_host_errors("x", "https://api.agentloft.com/v1"), [])
