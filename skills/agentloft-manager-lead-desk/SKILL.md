@@ -4,7 +4,7 @@ description: Daily lead review for AgentLoft primary managers, solo or team, fro
 license: PolyForm Shield 1.0.0. See LICENSE.md.
 compatibility: Reports need Node.js 18+. Live refresh needs Python 3.11+, network access to api.agentloft.com and the manager's AgentLoft key in agentloft-key.env in their lead-desk folder (or AGENTLOFT_CRM_API_KEY in the environment), normally in Claude Code or the Claude Desktop Code tab.
 metadata:
-  version: "0.1.4"
+  version: "0.1.5"
   author: "Omnishun.com"
 ---
 

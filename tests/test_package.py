@@ -65,6 +65,9 @@ class PackageTests(unittest.TestCase):
     def test_dashboard_footer_attribution_is_required(self):
         html = (package.SKILL_DIR / "assets" / "dashboard.html").read_text(encoding="utf-8")
         self.assertIn(">Another Fabulous Creation by Omnishun.com", html)
+        # The header names the product, not AgentLoft, so it does not read as an official AgentLoft page.
+        self.assertIn('<span class="md-wordmark">Lead Desk</span><span class="md-brandlabel">for AgentLoft</span>', html)
+        self.assertNotIn('md-wordmark">AgentLoft', html)
         footer = html[html.index("<footer"):html.index("</footer>")]
         self.assertIn('href="https://omnishun.com/"', footer)
         for name in ["scripts/report.cjs", "scripts/collect.py", "scripts/owners.cjs", "scripts/build-preview.cjs", "shared/report-model.cjs"]:
