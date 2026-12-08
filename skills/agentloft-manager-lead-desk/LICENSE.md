@@ -1,4 +1,4 @@
-Required Notice: Copyright 2026 Omnishun.com (https://omnishun.com/)
+Required Notice: Copyright 2026 TAK Marketing, LLC (https://omnishun.com/)
 
 # PolyForm Shield License 1.0.0
 

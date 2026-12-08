@@ -9,7 +9,7 @@
     {
       "name": "agentloft-manager-lead-desk",
       "description": "Daily lead review for AgentLoft team managers from AgentLoft's read-only API.",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "source": "./",
       "category": "productivity"
     }

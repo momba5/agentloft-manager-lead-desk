@@ -47,7 +47,7 @@ class PackageTests(unittest.TestCase):
 
     def test_license_ships_with_its_required_notice(self):
         text = (package.ROOT / "LICENSE.md").read_text(encoding="utf-8")
-        self.assertTrue(text.startswith("Required Notice: Copyright 2026 Omnishun.com"))
+        self.assertTrue(text.startswith("Required Notice: Copyright 2026 TAK Marketing, LLC (https://omnishun.com/)"))
         self.assertIn("# PolyForm Shield License 1.0.0", text)
         self.assertEqual((package.SKILL_DIR / "LICENSE.md").read_bytes(), (package.ROOT / "LICENSE.md").read_bytes())
 
